@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.5 on win32)" generated="2026-08-03T22:19:29.878712" rpa="false" schemaversion="5">
+<suite id="s1" name="Fluxo Compra" source="C:\iterasys01\Automation Test Store projeto final\simples\tests\fluxo_compra.robot">
+<test id="s1-t1" name="Fluxo completo de compra" line="20">
+<kw name="Dado que acesso o site Automation Test Store">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:30.149820" level="INFO">Opening browser 'Chrome' to base url 'https://automationteststore.com/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-08-03T22:19:30.149582" elapsed="5.732388"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-08-03T22:19:35.882246" elapsed="0.002905"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>${timeout}</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-08-03T22:19:35.885428" elapsed="0.001029"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a &gt; img[title="Automation Test Store"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-03T22:19:35.886601" elapsed="0.017566"/>
+</kw>
+<status status="PASS" start="2026-08-03T22:19:30.148955" elapsed="5.755357"/>
+</kw>
+<kw name="Quando clico para ir a pagina de login">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:35.905308" level="INFO">Clicking element 'css:a[href*="account/login"]'.</msg>
+<arg>css:a[href*="account/login"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-03T22:19:35.905085" elapsed="1.363014"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:span.maintext</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-03T22:19:37.268296" elapsed="0.013532"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:37.282239" level="INFO">Verifying element 'css:span.maintext' contains exact text 'ACCOUNT LOGIN'.</msg>
+<arg>css:span.maintext</arg>
+<arg>ACCOUNT LOGIN</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-03T22:19:37.282010" elapsed="0.014697"/>
+</kw>
+<status status="PASS" start="2026-08-03T22:19:35.904753" elapsed="1.392084"/>
+</kw>
+<kw name="E preencho os campos de login e senha">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:37.297687" level="INFO">Typing text 'yagovictor22' into text field 'id:loginFrm_loginname'.</msg>
+<arg>id:loginFrm_loginname</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-03T22:19:37.297476" elapsed="0.083681"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:37.381604" level="INFO">Typing password into text field 'id:loginFrm_password'.</msg>
+<msg time="2026-08-03T22:19:37.409161" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:loginFrm_password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-03T22:19:37.381342" elapsed="0.070895"/>
+</kw>
+<arg>${Login_Name}</arg>
+<arg>${Password}</arg>
+<status status="PASS" start="2026-08-03T22:19:37.297159" elapsed="0.155249"/>
+</kw>
+<kw name="E clico no botão de login">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:37.453219" level="INFO">Clicking button 'css:button[title="Login"]'.</msg>
+<arg>css:button[title="Login"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-03T22:19:37.453020" elapsed="1.717512"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:span.maintext</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-03T22:19:39.171057" elapsed="0.013142"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:39.184790" level="INFO">Verifying element 'css:span.maintext' contains exact text 'MY ACCOUNT'.</msg>
+<arg>css:span.maintext</arg>
+<arg>MY ACCOUNT</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-03T22:19:39.184440" elapsed="0.014469"/>
+</kw>
+<status status="PASS" start="2026-08-03T22:19:37.452778" elapsed="1.746260"/>
+</kw>
+<kw name="Entao sou direcionado para a pagina de login com sucesso">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:span.maintext</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-03T22:19:39.199715" elapsed="0.012828"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:39.213155" level="INFO">Verifying element 'css:span.maintext' contains exact text 'MY ACCOUNT'.</msg>
+<arg>css:span.maintext</arg>
+<arg>MY ACCOUNT</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-03T22:19:39.212807" elapsed="0.014465"/>
+</kw>
+<status status="PASS" start="2026-08-03T22:19:39.199375" elapsed="0.028061"/>
+</kw>
+<kw name="Quando clico para ir de Roupas e acessorios">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[href*="path=68"]</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-03T22:19:39.228023" elapsed="0.015274"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:39.243859" level="INFO">Clicking element 'css:a[href*="path=68"]'.</msg>
+<arg>css:a[href*="path=68"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-03T22:19:39.243554" elapsed="1.391332"/>
+</kw>
+<status status="PASS" start="2026-08-03T22:19:39.227772" elapsed="1.407227"/>
+</kw>
+<kw name="Entao visualizo a lista de produtos">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:span.maintext</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-03T22:19:40.635578" elapsed="0.012106"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:40.648206" level="INFO">Verifying element 'css:span.maintext' contains exact text 'APPAREL &amp; ACCESSORIES'.</msg>
+<arg>css:span.maintext</arg>
+<arg>APPAREL &amp; ACCESSORIES</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-03T22:19:40.647934" elapsed="0.012434"/>
+</kw>
+<status status="PASS" start="2026-08-03T22:19:40.635309" elapsed="0.025177"/>
+</kw>
+<kw name="Quando clico no produto">
+<kw name="Set Test Variable" owner="BuiltIn">
+<msg time="2026-08-03T22:19:40.661511" level="INFO">${test_product_name} = Designer Men Casual Formal Double Cuffs Grandad Band Collar Shirt Elegant Tie</msg>
+<arg>${test_product_name}</arg>
+<arg>${product_name}</arg>
+<doc>Makes a variable available everywhere within the scope of the current test.</doc>
+<status status="PASS" start="2026-08-03T22:19:40.661158" elapsed="0.000396"/>
+</kw>
+<kw name="Set Test Variable" owner="BuiltIn">
+<msg time="2026-08-03T22:19:40.661925" level="INFO">${32.00} = $32.00</msg>
+<arg>${test_product_price}</arg>
+<arg>${product_price}</arg>
+<doc>Makes a variable available everywhere within the scope of the current test.</doc>
+<status status="PASS" start="2026-08-03T22:19:40.661664" elapsed="0.000296"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a.prdocutname</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-03T22:19:40.662068" elapsed="0.013868"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:40.676370" level="INFO">Clicking element 'css:a.prdocutname'.</msg>
+<arg>css:a.prdocutname</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-03T22:19:40.676124" elapsed="1.990157"/>
+</kw>
+<arg>${TEST_PRODUCT_NAME}</arg>
+<arg>${TEST_PRODUCT_PRICE}</arg>
+<status status="PASS" start="2026-08-03T22:19:40.660819" elapsed="2.005577"/>
+</kw>
+<kw name="Entao sou direcionado para a pagina do produto">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath://span[normalize-space(.)="Latest Products"]</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-03T22:19:42.667017" elapsed="0.014289"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:42.681826" level="INFO">Verifying element 'xpath://span[normalize-space(.)="Latest Products"]' contains exact text 'LATEST PRODUCTS'.</msg>
+<arg>xpath://span[normalize-space(.)="Latest Products"]</arg>
+<arg>LATEST PRODUCTS</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-03T22:19:42.681571" elapsed="0.012489"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-03T22:19:42.694498" level="INFO">Verifying element 'css:span.bgnone' contains exact text 'Designer Men Casual Formal Double Cuffs Grandad Band Collar Shirt Elegant Tie'.</msg>
+<msg time="2026-08-03T22:19:42.788909" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-9.png"&gt;&lt;img src="selenium-screenshot-9.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-08-03T22:19:42.789083" level="FAIL">The text of element 'css:span.bgnone' should have been 'Designer Men Casual Formal Double Cuffs Grandad Band Collar Shirt Elegant Tie' but it was 'Product with options and stock locations'.</msg>
+<arg>css:span.bgnone</arg>
+<arg>${test_product_name}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="FAIL" start="2026-08-03T22:19:42.694239" elapsed="0.096464">The text of element 'css:span.bgnone' should have been 'Designer Men Casual Formal Double Cuffs Grandad Band Collar Shirt Elegant Tie' but it was 'Product with options and stock locations'.</status>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<arg>css:div.productfilneprice</arg>
+<arg>${TEST_PRODUCT_PRICE}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="NOT RUN" start="2026-08-03T22:19:42.791669" elapsed="0.000047"/>
+</kw>
+<status status="FAIL" start="2026-08-03T22:19:42.666727" elapsed="0.125122">The text of element 'css:span.bgnone' should have been 'Designer Men Casual Formal Double Cuffs Grandad Band Collar Shirt Elegant Tie' but it was 'Product with options and stock locations'.</status>
+</kw>
+<kw name="Quando clico em adicionar ao carrinho">
+<status status="NOT RUN" start="2026-08-03T22:19:42.792322" elapsed="0.000036"/>
+</kw>
+<kw name="Entao sou direcionado para a pagina do carrinho">
+<status status="NOT RUN" start="2026-08-03T22:19:42.792540" elapsed="0.000029"/>
+</kw>
+<kw name="E verifico se o produto foi adicionado ao carrinho">
+<status status="NOT RUN" start="2026-08-03T22:19:42.792729" elapsed="0.000024"/>
+</kw>
+<kw name="Quando clico no botao de checkout">
+<status status="NOT RUN" start="2026-08-03T22:19:42.792889" elapsed="0.000023"/>
+</kw>
+<kw name="Entao sou direcionado para a pagina de checkout">
+<status status="NOT RUN" start="2026-08-03T22:19:42.793045" elapsed="0.000022"/>
+</kw>
+<kw name="E clico no botao de confirmar pedido">
+<status status="NOT RUN" start="2026-08-03T22:19:42.793197" elapsed="0.000022"/>
+</kw>
+<kw name="Entao sou direcionado para a pagina de confirmacao do pedido">
+<status status="NOT RUN" start="2026-08-03T22:19:42.793395" elapsed="0.000028"/>
+</kw>
+<kw name="Quando clico no botao de continuar">
+<status status="NOT RUN" start="2026-08-03T22:19:42.793623" elapsed="0.000031"/>
+</kw>
+<kw name="Entao sou direcionado para a pagina inicial do site">
+<status status="NOT RUN" start="2026-08-03T22:19:42.793938" elapsed="0.000026"/>
+</kw>
+<kw name="E clico no botao Account">
+<status status="NOT RUN" start="2026-08-03T22:19:42.794157" elapsed="0.000029"/>
+</kw>
+<kw name="Entao clico no botao de logout">
+<status status="NOT RUN" start="2026-08-03T22:19:42.794358" elapsed="0.000025"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-08-03T22:19:42.794681" elapsed="2.147474"/>
+</kw>
+<status status="FAIL" start="2026-08-03T22:19:30.148132" elapsed="14.794327">The text of element 'css:span.bgnone' should have been 'Designer Men Casual Formal Double Cuffs Grandad Band Collar Shirt Elegant Tie' but it was 'Product with options and stock locations'.</status>
+</test>
+<status status="FAIL" start="2026-08-03T22:19:29.880252" elapsed="15.062927"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Fluxo Compra" id="s1" pass="0" fail="1" skip="0">Fluxo Compra</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

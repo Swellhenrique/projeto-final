@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.5 on win32)" generated="2026-08-12T12:03:59.283003" rpa="false" schemaversion="5">
+<suite id="s1" name="Automation Test Store projeto final" source="C:\iterasys01\Automation Test Store projeto final">
+<suite id="s1-s1" name="Tests" source="C:\iterasys01\Automation Test Store projeto final\tests">
+<suite id="s1-s1-s1" name="Po" source="C:\iterasys01\Automation Test Store projeto final\tests\po">
+<suite id="s1-s1-s1-s1" name="Selecionar Produto Po Ddt" source="C:\iterasys01\Automation Test Store projeto final\tests\po\selecionar_produto_po_ddt.robot">
+<test id="s1-s1-s1-s1-t1" name="TC001" line="11">
+<kw name="Abrir navegador" owner="base_page" type="SETUP">
+<kw name="Register Keyword To Run On Failure" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:03:59.640058" level="INFO">Tirar Screenshot will be run on failure.</msg>
+<arg>Tirar Screenshot</arg>
+<doc>Sets the keyword to execute, when a SeleniumLibrary keyword fails.</doc>
+<status status="PASS" start="2026-08-12T12:03:59.639747" elapsed="0.000646"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:03:59.640991" level="INFO">Opening browser 'Chrome' to base url 'https://automationteststore.com/'.</msg>
+<arg>url=${url}</arg>
+<arg>browser=${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-08-12T12:03:59.640608" elapsed="7.799751"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-08-12T12:04:07.440866" elapsed="0.026949"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>10000ms</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-08-12T12:04:07.468184" elapsed="0.001248"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a &gt; img[title="Automation Test Store"]</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:07.469695" elapsed="0.023122"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:03:59.638948" elapsed="7.854260"/>
+</kw>
+<kw name="Selecionar produto">
+<kw name="Clicar Para Ir A Pagina De Login" owner="home_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${MENU_LOGIN}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:07.494866" elapsed="0.017170"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:07.513163" level="INFO">Clicking element 'xpath=//a[contains(@href,"account/login")]'.</msg>
+<arg>${MENU_LOGIN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:07.512419" elapsed="1.614112"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:07.494534" elapsed="1.632210"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:09.127603" level="INFO">Verifying element 'css:span.maintext' contains exact text 'ACCOUNT LOGIN'.</msg>
+<arg>css:span.maintext</arg>
+<arg>ACCOUNT LOGIN</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-12T12:04:09.126920" elapsed="0.016193"/>
+</kw>
+<kw name="Preencher Usuario" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:09.144292" level="INFO">Typing text 'yagovictor22' into text field 'id=loginFrm_loginname'.</msg>
+<arg>id=loginFrm_loginname</arg>
+<arg>${usuario}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:09.143941" elapsed="0.070430"/>
+</kw>
+<arg>${USUARIO}</arg>
+<status status="PASS" start="2026-08-12T12:04:09.143437" elapsed="0.071170"/>
+</kw>
+<kw name="Preencher Senha" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:09.216543" level="INFO">Typing text 'Yagovictor22#' into text field 'id=loginFrm_password'.</msg>
+<arg>id=loginFrm_password</arg>
+<arg>${senha}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:09.216068" elapsed="0.066408"/>
+</kw>
+<arg>${SENHA}</arg>
+<status status="PASS" start="2026-08-12T12:04:09.214886" elapsed="0.067792"/>
+</kw>
+<kw name="Tirar Screenshot" owner="base_page">
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-08-12T12:04:09.283689" level="INFO">${date} = 2026-08-12 12:04:09.284</msg>
+<var>${date}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-08-12T12:04:09.283395" elapsed="0.000469"/>
+</kw>
+<kw name="Convert Date" owner="DateTime">
+<msg time="2026-08-12T12:04:09.290129" level="INFO">${date} = 2026.08.12_12.04.09</msg>
+<var>${date}</var>
+<arg>${date}</arg>
+<arg>result_format=%Y.%m.%d_%H.%M.%S</arg>
+<doc>Converts between supported `date formats`.</doc>
+<status status="PASS" start="2026-08-12T12:04:09.284011" elapsed="0.006610"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-08-12T12:04:09.292111" level="INFO">${date} = 2026.08.12_12.04.09</msg>
+<arg>${date}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-08-12T12:04:09.291012" elapsed="0.001620"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:09.368859" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/automationteststore/2026.08.12_12.04.09/TC001/2-login%20preenchido.png"&gt;&lt;img src="screenshots/automationteststore/2026.08.12_12.04.09/TC001/2-login%20preenchido.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>screenshots/automationteststore/${date}/${TEST_NAME}/${screenshot_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-08-12T12:04:09.292974" elapsed="0.076615"/>
+</kw>
+<arg>2-login preenchido</arg>
+<status status="PASS" start="2026-08-12T12:04:09.282905" elapsed="0.086976"/>
+</kw>
+<kw name="Clicar No Botao De Login" owner="login_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//button[@title="Login"]</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:09.371087" elapsed="0.024627"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:09.396517" level="INFO">Clicking element 'xpath=//button[@title="Login"]'.</msg>
+<arg>xpath=//button[@title="Login"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:09.395980" elapsed="1.883143"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:09.370234" elapsed="1.909090"/>
+</kw>
+<kw name="Validar Login" owner="login_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${MENSAGEM_LOGIN}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:11.280018" elapsed="0.013277"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:11.304834" level="INFO">Element 'css:div.menu_text' contains text 'Welcome back'.</msg>
+<arg>${MENSAGEM_LOGIN}</arg>
+<arg>Welcome back</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2026-08-12T12:04:11.293631" elapsed="0.011810"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:11.279543" elapsed="0.026108"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:11.316189" level="INFO">Element 'css:a &gt; img[title="Automation Test Store"]' is displayed.</msg>
+<arg>${LOGO}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:11.305856" elapsed="0.010651"/>
+</kw>
+<kw name="Tirar Screenshot" owner="base_page">
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-08-12T12:04:11.317989" level="INFO">${date} = 2026-08-12 12:04:11.318</msg>
+<var>${date}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-08-12T12:04:11.317564" elapsed="0.000575"/>
+</kw>
+<kw name="Convert Date" owner="DateTime">
+<msg time="2026-08-12T12:04:11.319469" level="INFO">${date} = 2026.08.12_12.04.11</msg>
+<var>${date}</var>
+<arg>${date}</arg>
+<arg>result_format=%Y.%m.%d_%H.%M.%S</arg>
+<doc>Converts between supported `date formats`.</doc>
+<status status="PASS" start="2026-08-12T12:04:11.318342" elapsed="0.001520"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-08-12T12:04:11.321014" level="INFO">${date} = 2026.08.12_12.04.11</msg>
+<arg>${date}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-08-12T12:04:11.320214" elapsed="0.001208"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:11.388389" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/automationteststore/2026.08.12_12.04.11/TC001/3-Login%20realizado.png"&gt;&lt;img src="screenshots/automationteststore/2026.08.12_12.04.11/TC001/3-Login%20realizado.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>screenshots/automationteststore/${date}/${TEST_NAME}/${screenshot_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-08-12T12:04:11.322075" elapsed="0.066686"/>
+</kw>
+<arg>3-Login realizado</arg>
+<status status="PASS" start="2026-08-12T12:04:11.316894" elapsed="0.072054"/>
+</kw>
+<kw name="Clicar Para Ir De Roupas E Acessorios" owner="home_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${MENU_APPAREL}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:11.389699" elapsed="0.012431"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:11.403365" level="INFO">Clicking element 'css:a[href*="path=68"]'.</msg>
+<arg>css:a[href*="path=68"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:11.402665" elapsed="1.960098"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:span.maintext</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:13.363046" elapsed="0.011572"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:13.375505" level="INFO">Verifying element 'css:span.maintext' contains exact text 'APPAREL &amp; ACCESSORIES'.</msg>
+<arg>css:span.maintext</arg>
+<arg>APPAREL &amp; ACCESSORIES</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-12T12:04:13.374936" elapsed="0.011646"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:11.389182" elapsed="1.997764"/>
+</kw>
+<kw name="Tirar Screenshot" owner="base_page">
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-08-12T12:04:13.388785" level="INFO">${date} = 2026-08-12 12:04:13.389</msg>
+<var>${date}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-08-12T12:04:13.388402" elapsed="0.000620"/>
+</kw>
+<kw name="Convert Date" owner="DateTime">
+<msg time="2026-08-12T12:04:13.389748" level="INFO">${date} = 2026.08.12_12.04.13</msg>
+<var>${date}</var>
+<arg>${date}</arg>
+<arg>result_format=%Y.%m.%d_%H.%M.%S</arg>
+<doc>Converts between supported `date formats`.</doc>
+<status status="PASS" start="2026-08-12T12:04:13.389219" elapsed="0.000689"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-08-12T12:04:13.390832" level="INFO">${date} = 2026.08.12_12.04.13</msg>
+<arg>${date}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-08-12T12:04:13.390113" elapsed="0.000915"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:13.479383" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/automationteststore/2026.08.12_12.04.13/TC001/4-Roupas%20e%20acessorios%20visualizadas.png"&gt;&lt;img src="screenshots/automationteststore/2026.08.12_12.04.13/TC001/4-Roupas%20e%20acessorios%20visualizadas.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>screenshots/automationteststore/${date}/${TEST_NAME}/${screenshot_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-08-12T12:04:13.391252" elapsed="0.088589"/>
+</kw>
+<arg>4-Roupas e acessorios visualizadas</arg>
+<status status="PASS" start="2026-08-12T12:04:13.387366" elapsed="0.092641"/>
+</kw>
+<kw name="Clicar No Produto" owner="products_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${titulo_secao}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:13.480909" elapsed="0.010624"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:13.492762" level="INFO">Verifying element 'css:span.maintext' contains exact text 'APPAREL &amp; ACCESSORIES'.</msg>
+<arg>${titulo_secao}</arg>
+<arg>APPAREL &amp; ACCESSORIES</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-12T12:04:13.491892" elapsed="0.012624"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:13.505632" level="INFO">Clicking element 'xpath=//a[@title="Jersey Cotton Striped Polo Shirt"]'.</msg>
+<arg>xpath=//a[@title="${product_name}"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:13.504894" elapsed="1.807826"/>
+</kw>
+<arg>${produto}</arg>
+<status status="PASS" start="2026-08-12T12:04:13.480317" elapsed="1.832602"/>
+</kw>
+<kw name="Validar Produto" owner="product_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${TITULO_PRODUTO}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:15.313774" elapsed="0.013833"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:15.328455" level="INFO">Verifying element 'xpath=//span[@class="bgnone"]' contains exact text 'Jersey Cotton Striped Polo Shirt'.</msg>
+<arg>${TITULO_PRODUTO}</arg>
+<arg>${product_name}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-12T12:04:15.327957" elapsed="0.012531"/>
+</kw>
+<arg>${produto}</arg>
+<status status="PASS" start="2026-08-12T12:04:15.313203" elapsed="0.027485"/>
+</kw>
+<kw name="Validar Preco Do Produto" owner="product_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${PRECO_PRODUTO}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:15.341386" elapsed="0.013953"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:15.356283" level="INFO">Verifying element 'css:div.productfilneprice' contains exact text '$6.75'.</msg>
+<arg>${PRECO_PRODUTO}</arg>
+<arg>${price}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-12T12:04:15.355672" elapsed="0.012094"/>
+</kw>
+<arg>${preco}</arg>
+<status status="PASS" start="2026-08-12T12:04:15.340908" elapsed="0.027103"/>
+</kw>
+<kw name="Tirar Screenshot" owner="base_page">
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-08-12T12:04:15.369241" level="INFO">${date} = 2026-08-12 12:04:15.369</msg>
+<var>${date}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-08-12T12:04:15.368885" elapsed="0.000578"/>
+</kw>
+<kw name="Convert Date" owner="DateTime">
+<msg time="2026-08-12T12:04:15.370246" level="INFO">${date} = 2026.08.12_12.04.15</msg>
+<var>${date}</var>
+<arg>${date}</arg>
+<arg>result_format=%Y.%m.%d_%H.%M.%S</arg>
+<doc>Converts between supported `date formats`.</doc>
+<status status="PASS" start="2026-08-12T12:04:15.369656" elapsed="0.000871"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-08-12T12:04:15.372261" level="INFO">${date} = 2026.08.12_12.04.15</msg>
+<arg>${date}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-08-12T12:04:15.370881" elapsed="0.001674"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:15.470659" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/automationteststore/2026.08.12_12.04.15/TC001/5-Produto%20selecionado.png"&gt;&lt;img src="screenshots/automationteststore/2026.08.12_12.04.15/TC001/5-Produto%20selecionado.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>screenshots/automationteststore/${date}/${TEST_NAME}/${screenshot_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-08-12T12:04:15.372866" elapsed="0.098584"/>
+</kw>
+<arg>5-Produto selecionado</arg>
+<status status="PASS" start="2026-08-12T12:04:15.368335" elapsed="0.103404"/>
+</kw>
+<kw name="Clicar No Botao Add To Cart" owner="product_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ADD_TO_CART}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:15.472730" elapsed="0.013042"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:15.486775" level="INFO">Clicking element 'css:a.cart'.</msg>
+<arg>${ADD_TO_CART}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:15.486162" elapsed="2.034916"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:15.472056" elapsed="2.049265"/>
+</kw>
+<kw name="Tirar Screenshot" owner="base_page">
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-08-12T12:04:17.522629" level="INFO">${date} = 2026-08-12 12:04:17.523</msg>
+<var>${date}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.522307" elapsed="0.000533"/>
+</kw>
+<kw name="Convert Date" owner="DateTime">
+<msg time="2026-08-12T12:04:17.523607" level="INFO">${date} = 2026.08.12_12.04.17</msg>
+<var>${date}</var>
+<arg>${date}</arg>
+<arg>result_format=%Y.%m.%d_%H.%M.%S</arg>
+<doc>Converts between supported `date formats`.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.523030" elapsed="0.000743"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-08-12T12:04:17.524670" level="INFO">${date} = 2026.08.12_12.04.17</msg>
+<arg>${date}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.523974" elapsed="0.000945"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:17.839611" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/automationteststore/2026.08.12_12.04.17/TC001/6-Produto%20adicionado%20ao%20carrinho.png"&gt;&lt;img src="screenshots/automationteststore/2026.08.12_12.04.17/TC001/6-Produto%20adicionado%20ao%20carrinho.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>screenshots/automationteststore/${date}/${TEST_NAME}/${screenshot_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.525203" elapsed="0.314960"/>
+</kw>
+<arg>6-Produto adicionado ao carrinho</arg>
+<status status="PASS" start="2026-08-12T12:04:17.521567" elapsed="0.318779"/>
+</kw>
+<kw name="Validar Tela Do Carrinho" owner="cart_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${TXT_CARRINHO}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.841058" elapsed="0.013666"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:17.855598" level="INFO">Verifying element 'xpath=//span[@class="maintext"]' contains exact text 'SHOPPING CART'.</msg>
+<arg>${TXT_CARRINHO}</arg>
+<arg>SHOPPING CART</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.855037" elapsed="0.011196"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:17.840585" elapsed="0.025935"/>
+</kw>
+<kw name="Validar Produto No Carrinho" owner="cart_page">
+<kw name="Get Element Count" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:17.874433" level="INFO">${quantidade} = 5</msg>
+<var>${quantidade}</var>
+<arg>xpath=//a[contains(@href,"product_id=")]</arg>
+<doc>Returns the number of elements matching ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.867419" elapsed="0.007202"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-08-12T12:04:17.875401" level="INFO">PRODUTOS ENCONTRADOS NO CARRINHO: 5</msg>
+<arg>PRODUTOS ENCONTRADOS NO CARRINHO: ${quantidade}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.874864" elapsed="0.000707"/>
+</kw>
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:17.881237" level="INFO">${textos} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="44c783e766635894da084f383fb80c60", element="f.236104D88A41018DF6C72E8F2B5AE445.d.D605D934F3E8DD67F32BBE49EB9F0510.e.204")&gt;, &lt;selenium.webdri...</msg>
+<var>${textos}</var>
+<arg>xpath=//a[contains(@href,"product_id=")]</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.875727" elapsed="0.005701"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:17.888594" level="INFO">${texto} = </msg>
+<var>${texto}</var>
+<arg>${elemento}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.882408" elapsed="0.006558"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-08-12T12:04:17.889749" level="INFO">PRODUTO ENCONTRADO: </msg>
+<arg>PRODUTO ENCONTRADO: ${texto}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.889210" elapsed="0.000677"/>
+</kw>
+<var name="${elemento}">&lt;selenium.webdriver.remote.webelement.WebElement (session="44c783e766635894da084f383fb80c60", element="f.236104D88A41018DF6C72E8F2B5AE445.d.D605D934F3E8DD67F32BBE49EB9F0510.e.204")&gt;</var>
+<status status="PASS" start="2026-08-12T12:04:17.882080" elapsed="0.007899"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:17.896102" level="INFO">${texto} = </msg>
+<var>${texto}</var>
+<arg>${elemento}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.890429" elapsed="0.005858"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-08-12T12:04:17.897139" level="INFO">PRODUTO ENCONTRADO: </msg>
+<arg>PRODUTO ENCONTRADO: ${texto}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.896580" elapsed="0.000819"/>
+</kw>
+<var name="${elemento}">&lt;selenium.webdriver.remote.webelement.WebElement (session="44c783e766635894da084f383fb80c60", element="f.236104D88A41018DF6C72E8F2B5AE445.d.D605D934F3E8DD67F32BBE49EB9F0510.e.205")&gt;</var>
+<status status="PASS" start="2026-08-12T12:04:17.890153" elapsed="0.007387"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:17.904433" level="INFO">${texto} = </msg>
+<var>${texto}</var>
+<arg>${elemento}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.897972" elapsed="0.006844"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-08-12T12:04:17.905773" level="INFO">PRODUTO ENCONTRADO: </msg>
+<arg>PRODUTO ENCONTRADO: ${texto}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.905100" elapsed="0.000885"/>
+</kw>
+<var name="${elemento}">&lt;selenium.webdriver.remote.webelement.WebElement (session="44c783e766635894da084f383fb80c60", element="f.236104D88A41018DF6C72E8F2B5AE445.d.D605D934F3E8DD67F32BBE49EB9F0510.e.206")&gt;</var>
+<status status="PASS" start="2026-08-12T12:04:17.897734" elapsed="0.008384"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:17.912649" level="INFO">${texto} = Jersey Cotton Striped Polo Shirt</msg>
+<var>${texto}</var>
+<arg>${elemento}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.906637" elapsed="0.006199"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-08-12T12:04:17.913604" level="INFO">PRODUTO ENCONTRADO: Jersey Cotton Striped Polo Shirt</msg>
+<arg>PRODUTO ENCONTRADO: ${texto}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.913074" elapsed="0.000691"/>
+</kw>
+<var name="${elemento}">&lt;selenium.webdriver.remote.webelement.WebElement (session="44c783e766635894da084f383fb80c60", element="f.236104D88A41018DF6C72E8F2B5AE445.d.D605D934F3E8DD67F32BBE49EB9F0510.e.207")&gt;</var>
+<status status="PASS" start="2026-08-12T12:04:17.906317" elapsed="0.007587"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:17.921151" level="INFO">${texto} = Continue Shopping</msg>
+<var>${texto}</var>
+<arg>${elemento}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.914444" elapsed="0.007047"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-08-12T12:04:17.922481" level="INFO">PRODUTO ENCONTRADO: Continue Shopping</msg>
+<arg>PRODUTO ENCONTRADO: ${texto}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.921788" elapsed="0.000970"/>
+</kw>
+<var name="${elemento}">&lt;selenium.webdriver.remote.webelement.WebElement (session="44c783e766635894da084f383fb80c60", element="f.236104D88A41018DF6C72E8F2B5AE445.d.D605D934F3E8DD67F32BBE49EB9F0510.e.199")&gt;</var>
+<status status="PASS" start="2026-08-12T12:04:17.914126" elapsed="0.008814"/>
+</iter>
+<var>${elemento}</var>
+<value>@{textos}</value>
+<status status="PASS" start="2026-08-12T12:04:17.881647" elapsed="0.041383"/>
+</for>
+<arg>${produto}</arg>
+<status status="PASS" start="2026-08-12T12:04:17.866883" elapsed="0.056268"/>
+</kw>
+<kw name="Validar Total Do Carrinho" owner="cart_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${TOTAL_CARRINHO}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.923849" elapsed="0.012166"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:17.936940" level="INFO">Verifying element 'xpath=//span[@class="bold totalamout"]' contains exact text '$9.75'.</msg>
+<arg>${TOTAL_CARRINHO}</arg>
+<arg>${total}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.936299" elapsed="0.010547"/>
+</kw>
+<arg>${total}</arg>
+<status status="PASS" start="2026-08-12T12:04:17.923387" elapsed="0.023672"/>
+</kw>
+<kw name="Tirar Screenshot" owner="base_page">
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-08-12T12:04:17.948084" level="INFO">${date} = 2026-08-12 12:04:17.948</msg>
+<var>${date}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.947808" elapsed="0.000642"/>
+</kw>
+<kw name="Convert Date" owner="DateTime">
+<msg time="2026-08-12T12:04:17.949042" level="INFO">${date} = 2026.08.12_12.04.17</msg>
+<var>${date}</var>
+<arg>${date}</arg>
+<arg>result_format=%Y.%m.%d_%H.%M.%S</arg>
+<doc>Converts between supported `date formats`.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.948621" elapsed="0.000654"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-08-12T12:04:17.950523" level="INFO">${date} = 2026.08.12_12.04.17</msg>
+<arg>${date}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.949607" elapsed="0.001264"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:18.014444" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/automationteststore/2026.08.12_12.04.17/TC001/7-Total%20do%20carrinho%20verificado.png"&gt;&lt;img src="screenshots/automationteststore/2026.08.12_12.04.17/TC001/7-Total%20do%20carrinho%20verificado.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>screenshots/automationteststore/${date}/${TEST_NAME}/${screenshot_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-08-12T12:04:17.951153" elapsed="0.063610"/>
+</kw>
+<arg>7-Total do carrinho verificado</arg>
+<status status="PASS" start="2026-08-12T12:04:17.947297" elapsed="0.067738"/>
+</kw>
+<kw name="Clicar No Botao De Checkout" owner="confirmation_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_checkout}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:18.016163" elapsed="0.013038"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:18.029924" level="INFO">Clicking element 'id=cart_checkout1'.</msg>
+<arg>${BTN_checkout}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:18.029465" elapsed="2.895566"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:18.015377" elapsed="2.910065"/>
+</kw>
+<kw name="Validar Confirmacao Do Pedido" owner="order_confirmation_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${txt_confirmation}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:20.926881" elapsed="0.017536"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:20.945731" level="INFO">Verifying element 'xpath=//span[@class="maintext"]' contains exact text 'CHECKOUT CONFIRMATION'.</msg>
+<arg>${txt_confirmation}</arg>
+<arg>CHECKOUT CONFIRMATION</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-08-12T12:04:20.944822" elapsed="0.017793"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:20.925941" elapsed="0.037080"/>
+</kw>
+<kw name="Clicar Em Confirmar Pedido" owner="order_confirmation_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Btn_CONFIRMAR_PEDIDO}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:20.964215" elapsed="0.016697"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:20.981950" level="INFO">Clicking element 'id=checkout_btn'.</msg>
+<arg>${Btn_CONFIRMAR_PEDIDO}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:20.981280" elapsed="0.061388"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:20.963551" elapsed="0.079404"/>
+</kw>
+<kw name="Clicar No Botao Continue" owner="order_confirmation_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${btn_continue}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:21.044036" elapsed="5.245146"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:26.290467" level="INFO">Clicking element 'css:a[title="Continue"]'.</msg>
+<arg>${btn_continue}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:26.289670" elapsed="2.343721"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:21.043295" elapsed="7.590410"/>
+</kw>
+<kw name="Tirar Screenshot" owner="base_page">
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-08-12T12:04:28.635750" level="INFO">${date} = 2026-08-12 12:04:28.636</msg>
+<var>${date}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-08-12T12:04:28.635083" elapsed="0.001092"/>
+</kw>
+<kw name="Convert Date" owner="DateTime">
+<msg time="2026-08-12T12:04:28.637134" level="INFO">${date} = 2026.08.12_12.04.28</msg>
+<var>${date}</var>
+<arg>${date}</arg>
+<arg>result_format=%Y.%m.%d_%H.%M.%S</arg>
+<doc>Converts between supported `date formats`.</doc>
+<status status="PASS" start="2026-08-12T12:04:28.636480" elapsed="0.000906"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-08-12T12:04:28.638177" level="INFO">${date} = 2026.08.12_12.04.28</msg>
+<arg>${date}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-08-12T12:04:28.637596" elapsed="0.000738"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:28.698661" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/automationteststore/2026.08.12_12.04.28/TC001/8-Confirmacao%20do%20pedido%20realizada.png"&gt;&lt;img src="screenshots/automationteststore/2026.08.12_12.04.28/TC001/8-Confirmacao%20do%20pedido%20realizada.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>screenshots/automationteststore/${date}/${TEST_NAME}/${screenshot_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-08-12T12:04:28.638533" elapsed="0.060504"/>
+</kw>
+<arg>8-Confirmacao do pedido realizada</arg>
+<status status="PASS" start="2026-08-12T12:04:28.634107" elapsed="0.065124"/>
+</kw>
+<kw name="Clicar No Account" owner="home_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ACCOUNT_MENU}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:28.699984" elapsed="0.012938"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:28.714187" level="INFO">Clicking element 'css:a.menu_account'.</msg>
+<arg>${ACCOUNT_MENU}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:28.713389" elapsed="1.500800"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:28.699462" elapsed="1.515140"/>
+</kw>
+<kw name="Validar Pagina Account" owner="account_page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${TITULO_ACCOUNT}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:30.215336" elapsed="0.012549"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:30.239197" level="INFO">Element 'css:span.maintext' is displayed.</msg>
+<arg>${TITULO_ACCOUNT}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-12T12:04:30.228159" elapsed="0.011277"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:30.214851" elapsed="0.024774"/>
+</kw>
+<kw name="Clicar No Logout" owner="account_page">
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${BOTAO_LOGOFF}</arg>
+<arg>10000ms</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-08-12T12:04:30.240411" elapsed="0.007808"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:30.248926" level="INFO">Clicking link 'Logoff'.</msg>
+<arg>Logoff</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T12:04:30.248508" elapsed="1.836195"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:30.239883" elapsed="1.845038"/>
+</kw>
+<kw name="Tirar Screenshot" owner="base_page">
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-08-12T12:04:32.086229" level="INFO">${date} = 2026-08-12 12:04:32.086</msg>
+<var>${date}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-08-12T12:04:32.085826" elapsed="0.000736"/>
+</kw>
+<kw name="Convert Date" owner="DateTime">
+<msg time="2026-08-12T12:04:32.087404" level="INFO">${date} = 2026.08.12_12.04.32</msg>
+<var>${date}</var>
+<arg>${date}</arg>
+<arg>result_format=%Y.%m.%d_%H.%M.%S</arg>
+<doc>Converts between supported `date formats`.</doc>
+<status status="PASS" start="2026-08-12T12:04:32.086775" elapsed="0.001075"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-08-12T12:04:32.088837" level="INFO">${date} = 2026.08.12_12.04.32</msg>
+<arg>${date}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-08-12T12:04:32.088201" elapsed="0.000971"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-08-12T12:04:32.155122" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/automationteststore/2026.08.12_12.04.32/TC001/8-Logout%20realizado.png"&gt;&lt;img src="screenshots/automationteststore/2026.08.12_12.04.32/TC001/8-Logout%20realizado.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>screenshots/automationteststore/${date}/${TEST_NAME}/${screenshot_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-08-12T12:04:32.089470" elapsed="0.066079"/>
+</kw>
+<arg>8-Logout realizado</arg>
+<status status="PASS" start="2026-08-12T12:04:32.085198" elapsed="0.070628"/>
+</kw>
+<arg>${USUARIO}</arg>
+<arg>${SENHA}</arg>
+<arg>Jersey Cotton Striped Polo Shirt</arg>
+<arg>$6.75</arg>
+<arg>$9.75</arg>
+<status status="PASS" start="2026-08-12T12:04:07.493898" elapsed="24.662075"/>
+</kw>
+<kw name="Fechar navegador" owner="base_page" type="TEARDOWN">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-12T12:04:32.658150" level="INFO">Slept 500 milliseconds.</msg>
+<arg>500ms</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-12T12:04:32.157298" elapsed="0.501357"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-08-12T12:04:32.658907" elapsed="2.691645"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:04:32.156658" elapsed="3.194145"/>
+</kw>
+<status status="PASS" start="2026-08-12T12:03:59.635853" elapsed="35.715206"/>
+</test>
+<status status="PASS" start="2026-08-12T12:03:59.338145" elapsed="36.018882"/>
+</suite>
+<status status="PASS" start="2026-08-12T12:03:59.329896" elapsed="36.034305"/>
+</suite>
+<status status="PASS" start="2026-08-12T12:03:59.321713" elapsed="36.046072"/>
+</suite>
+<status status="PASS" start="2026-08-12T12:03:59.289043" elapsed="36.081876"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Automation Test Store projeto final" id="s1" pass="1" fail="0" skip="0">Automation Test Store projeto final</stat>
+<stat name="Tests" id="s1-s1" pass="1" fail="0" skip="0">Automation Test Store projeto final.Tests</stat>
+<stat name="Po" id="s1-s1-s1" pass="1" fail="0" skip="0">Automation Test Store projeto final.Tests.Po</stat>
+<stat name="Selecionar Produto Po Ddt" id="s1-s1-s1-s1" pass="1" fail="0" skip="0">Automation Test Store projeto final.Tests.Po.Selecionar Produto Po Ddt</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.5 on win32)" generated="2026-08-19T23:58:14.709735" rpa="false" schemaversion="5">
+<suite id="s1" name="Mobile projeto final" source="C:\iterasys01\Mobile_projeto_final">
+<suite id="s1-s1" name="Po" source="C:\iterasys01\Mobile_projeto_final\po">
+<suite id="s1-s1-s1" name="Test Produto Po" source="C:\iterasys01\Mobile_projeto_final\po\test_produto_po.robot">
+<test id="s1-s1-s1-t1" name="Adicionar Dois Produtos Ao Carrinho" line="12">
+<kw name="Abrir Aplicativo" owner="setup">
+<kw name="Open Application" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:10.783712" level="INFO">Redirecting https://Susumakan22:b3b78eb4-f1f6-4383-8bd0-a30dcdcd8b12@ondemand.us-west-1.saucelabs.com:443/wd/hub/session -&gt; https://Susumakan22:b3b78eb4-f1f6-4383-8bd0-a30dcdcd8b12@ondemand.us-west-1.saucelabs.com:443/wd/hub/session/547f776a435b4c009b5a2a4fd05d9bf4?service=sp&amp;attempt=1</msg>
+<msg time="2026-08-19T23:59:13.971133" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${REMOTE_URL}</arg>
+<arg>platformName=Android</arg>
+<arg>appium:platformVersion=16.0</arg>
+<arg>appium:deviceName=Android GoogleAPI Emulator</arg>
+<arg>appium:deviceOrientation=portrait</arg>
+<arg>appium:app=storage:filename=mda-2.2.0-25.apk</arg>
+<arg>appium:appPackage=com.saucelabs.mydemoapp.android</arg>
+<arg>appium:appActivity=com.saucelabs.mydemoapp.android.view.activities.SplashActivity</arg>
+<arg>appium:automationName=UiAutomator2</arg>
+<arg>browserName=</arg>
+<arg>appium:ensureWebviewsHavePages=${True}</arg>
+<arg>appium:nativeWebScreenshot=${True}</arg>
+<arg>appium:newCommandTimeout=${3600}</arg>
+<arg>appium:connectHardwareKeyboard=${True}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2026-08-19T23:58:15.171907" elapsed="58.799611"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:58:15.171153" elapsed="58.800586"/>
+</kw>
+<kw name="Validar Logo" owner="home_page">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:15.529523" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/mTvTitle</msg>
+<msg time="2026-08-19T23:59:15.529757" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${LOGO}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:13.972433" elapsed="1.557741"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:59:13.972030" elapsed="1.558322"/>
+</kw>
+<kw name="Abrir Menu" owner="menu_page">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:16.850219" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/menuIV</msg>
+<msg time="2026-08-19T23:59:16.850611" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${MENU_BUTTON}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:15.531115" elapsed="1.319860"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:16.851887" level="INFO">Clicking element 'id=com.saucelabs.mydemoapp.android:id/menuIV'.</msg>
+<msg time="2026-08-19T23:59:18.942052" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/menuIV</msg>
+<msg time="2026-08-19T23:59:18.942409" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${MENU_BUTTON}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-19T23:59:16.851234" elapsed="2.091432"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:59:15.530695" elapsed="3.412176"/>
+</kw>
+<kw name="Validar Opcoes Do Menu" owner="menu_page">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:20.226973" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${CATALOG}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:18.943894" elapsed="1.283546"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:21.526489" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${WEBVIEW}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:20.227687" elapsed="1.299218"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:22.835205" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${QR_CODE}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:21.527154" elapsed="1.308551"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:24.122095" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${GEO_LOCATION}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:22.835974" elapsed="1.286565"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:25.426418" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${DRAWING}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:24.122784" elapsed="1.304094"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:26.677243" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${ABOUT}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:25.427111" elapsed="1.250566"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:27.899963" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${RESET_APP}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:26.677912" elapsed="1.222508"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:29.136960" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${FINGERPRINT}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:27.900658" elapsed="1.236769"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:30.372883" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${VIRTUAL_USB}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:29.137686" elapsed="1.235688"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:31.624959" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${CRASH_APP}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:30.373614" elapsed="1.251868"/>
+</kw>
+<kw name="Swipe" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:35.351393" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>start_x=392</arg>
+<arg>start_y=1027</arg>
+<arg>end_x=413</arg>
+<arg>end_y=201</arg>
+<doc>Swipes from one point to another point, for an optional ``duration``.</doc>
+<status status="PASS" start="2026-08-19T23:59:31.625731" elapsed="3.726052"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:36.578087" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${LOGIN}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:35.352007" elapsed="1.226576"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:59:18.943435" elapsed="17.635350"/>
+</kw>
+<kw name="Abrir Catalogo" owner="menu_page">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:38.097052" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${CATALOG}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:36.579536" elapsed="1.517914"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:38.098084" level="INFO">Clicking element 'android=new UiSelector().text("Catalog")'.</msg>
+<msg time="2026-08-19T23:59:40.651864" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${CATALOG}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-19T23:59:38.097682" elapsed="2.554576"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:59:36.579129" elapsed="4.073307"/>
+</kw>
+<kw name="Selecionar Produto" owner="home_page">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:41.858627" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/menuIV</msg>
+<msg time="2026-08-19T23:59:41.858963" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${MENU_BUTTON}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:40.653137" elapsed="1.206093"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:41.859835" level="INFO">Clicking element 'android=new UiSelector().resourceId("com.saucelabs.mydemoapp.android:id/productIV").instance(0)'.</msg>
+<msg time="2026-08-19T23:59:44.219549" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${BACKPACK}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-19T23:59:41.859445" elapsed="2.360502"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:59:40.652771" elapsed="3.567343"/>
+</kw>
+<kw name="Validar Nome Do Produto" owner="products_page">
+<kw name="Element Text Should Be" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:44.221414" level="INFO">Verifying element 'com.saucelabs.mydemoapp.android:id/productTV' contains exactly text 'Sauce Labs Backpack'.</msg>
+<msg time="2026-08-19T23:59:45.661006" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/productTV</msg>
+<msg time="2026-08-19T23:59:45.661352" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${PRODUCT_NAME}</arg>
+<arg>${expected_name}</arg>
+<doc>Verifies that the element identified by ``locator`` contains the exact text ``expected``.</doc>
+<status status="PASS" start="2026-08-19T23:59:44.220958" elapsed="1.440668"/>
+</kw>
+<arg>Sauce Labs Backpack</arg>
+<status status="PASS" start="2026-08-19T23:59:44.220466" elapsed="1.441347"/>
+</kw>
+<kw name="Swipe Para Adicionar Ao Carrinho" owner="products_page">
+<kw name="Swipe" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:48.363726" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>start_x=392</arg>
+<arg>start_y=1027</arg>
+<arg>end_x=413</arg>
+<arg>end_y=201</arg>
+<doc>Swipes from one point to another point, for an optional ``duration``.</doc>
+<status status="PASS" start="2026-08-19T23:59:45.662508" elapsed="2.701738"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:59:45.662160" elapsed="2.702327"/>
+</kw>
+<kw name="Validar Preco Do Produto" owner="products_page">
+<kw name="Element Text Should Be" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:48.365968" level="INFO">Verifying element 'id=com.saucelabs.mydemoapp.android:id/priceTV' contains exactly text '$ 29.99'.</msg>
+<msg time="2026-08-19T23:59:49.619947" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/priceTV</msg>
+<msg time="2026-08-19T23:59:49.620186" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${PRODUCT_PRICE}</arg>
+<arg>${expected_price}</arg>
+<doc>Verifies that the element identified by ``locator`` contains the exact text ``expected``.</doc>
+<status status="PASS" start="2026-08-19T23:59:48.365528" elapsed="1.255152"/>
+</kw>
+<arg>$ 29.99</arg>
+<status status="PASS" start="2026-08-19T23:59:48.364959" elapsed="1.255979"/>
+</kw>
+<kw name="Adicionar Produto Ao Carrinho" owner="products_page">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:49.622896" level="INFO">Clicking element 'accessibility_id=Tap to add product to cart'.</msg>
+<msg time="2026-08-19T23:59:52.085727" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${ADD_TO_CART}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-19T23:59:49.622487" elapsed="2.463750"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:59:49.621896" elapsed="2.464555"/>
+</kw>
+<kw name="Abrir Menu" owner="menu_page">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:53.308186" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/menuIV</msg>
+<msg time="2026-08-19T23:59:53.308438" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${MENU_BUTTON}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:52.087216" elapsed="1.221572"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:53.309770" level="INFO">Clicking element 'id=com.saucelabs.mydemoapp.android:id/menuIV'.</msg>
+<msg time="2026-08-19T23:59:55.791667" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/menuIV</msg>
+<msg time="2026-08-19T23:59:55.791890" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${MENU_BUTTON}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-19T23:59:53.309080" elapsed="2.483244"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:59:52.086827" elapsed="3.705681"/>
+</kw>
+<kw name="Abrir Catalogo" owner="menu_page">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:57.029416" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${CATALOG}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-19T23:59:55.793474" elapsed="1.236438"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:57.030570" level="INFO">Clicking element 'android=new UiSelector().text("Catalog")'.</msg>
+<msg time="2026-08-19T23:59:59.585298" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${CATALOG}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-19T23:59:57.030158" elapsed="2.555656"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:59:55.792956" elapsed="3.793034"/>
+</kw>
+<kw name="Selecionar Segundo Produto" owner="home_page">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-19T23:59:59.587139" level="INFO">Clicking element 'android=new UiSelector().resourceId("com.saucelabs.mydemoapp.android:id/productIV").instance(2)'.</msg>
+<msg time="2026-08-20T00:00:02.234483" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${PRODUTO_2}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-19T23:59:59.586735" elapsed="2.648285"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:59:59.586316" elapsed="2.648877"/>
+</kw>
+<kw name="Validar Nome Do Produto" owner="products_page">
+<kw name="Element Text Should Be" owner="AppiumLibrary">
+<msg time="2026-08-20T00:00:02.236454" level="INFO">Verifying element 'com.saucelabs.mydemoapp.android:id/productTV' contains exactly text 'Sauce Labs Backpack (orange)'.</msg>
+<msg time="2026-08-20T00:00:03.663996" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/productTV</msg>
+<msg time="2026-08-20T00:00:03.664393" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${PRODUCT_NAME}</arg>
+<arg>${expected_name}</arg>
+<doc>Verifies that the element identified by ``locator`` contains the exact text ``expected``.</doc>
+<status status="PASS" start="2026-08-20T00:00:02.236033" elapsed="1.428753"/>
+</kw>
+<arg>Sauce Labs Backpack (orange)</arg>
+<status status="PASS" start="2026-08-20T00:00:02.235543" elapsed="1.429441"/>
+</kw>
+<kw name="Swipe Para Adicionar Ao Carrinho" owner="products_page">
+<kw name="Swipe" owner="AppiumLibrary">
+<msg time="2026-08-20T00:00:06.433827" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>start_x=392</arg>
+<arg>start_y=1027</arg>
+<arg>end_x=413</arg>
+<arg>end_y=201</arg>
+<doc>Swipes from one point to another point, for an optional ``duration``.</doc>
+<status status="PASS" start="2026-08-20T00:00:03.665823" elapsed="2.768489"/>
+</kw>
+<status status="PASS" start="2026-08-20T00:00:03.665349" elapsed="2.769196"/>
+</kw>
+<kw name="Validar Preco Do Produto" owner="products_page">
+<kw name="Element Text Should Be" owner="AppiumLibrary">
+<msg time="2026-08-20T00:00:06.435784" level="INFO">Verifying element 'id=com.saucelabs.mydemoapp.android:id/priceTV' contains exactly text '$ 29.99'.</msg>
+<msg time="2026-08-20T00:00:07.667065" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/priceTV</msg>
+<msg time="2026-08-20T00:00:07.667488" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${PRODUCT_PRICE}</arg>
+<arg>${expected_price}</arg>
+<doc>Verifies that the element identified by ``locator`` contains the exact text ``expected``.</doc>
+<status status="PASS" start="2026-08-20T00:00:06.435368" elapsed="1.232509"/>
+</kw>
+<arg>$ 29.99</arg>
+<status status="PASS" start="2026-08-20T00:00:06.434891" elapsed="1.233217"/>
+</kw>
+<kw name="Adicionar Produto Ao Carrinho" owner="products_page">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-20T00:00:07.669192" level="INFO">Clicking element 'accessibility_id=Tap to add product to cart'.</msg>
+<msg time="2026-08-20T00:00:10.155802" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${ADD_TO_CART}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-20T00:00:07.668866" elapsed="2.487456"/>
+</kw>
+<status status="PASS" start="2026-08-20T00:00:07.668490" elapsed="2.488034"/>
+</kw>
+<kw name="Abrir Carrinho" owner="cart_page">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-20T00:00:10.157606" level="INFO">Clicking element 'android=new UiSelector().className("android.widget.ImageView").instance(3)'.</msg>
+<msg time="2026-08-20T00:00:12.568893" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${CART_ICON}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-20T00:00:10.157289" elapsed="2.412083"/>
+</kw>
+<status status="PASS" start="2026-08-20T00:00:10.156951" elapsed="2.412613"/>
+</kw>
+<kw name="Validar Valor Total" owner="cart_page">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-20T00:00:13.777184" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${TOTAL_LABEL}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-20T00:00:12.570412" elapsed="1.207313"/>
+</kw>
+<kw name="Element Text Should Be" owner="AppiumLibrary">
+<msg time="2026-08-20T00:00:13.778509" level="INFO">Verifying element 'id=com.saucelabs.mydemoapp.android:id/totalPriceTV' contains exactly text '$ 59.98'.</msg>
+<msg time="2026-08-20T00:00:14.973564" level="INFO">criteria is com.saucelabs.mydemoapp.android:id/totalPriceTV</msg>
+<msg time="2026-08-20T00:00:14.973936" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}
+C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<arg>${TOTAL_PRICE}</arg>
+<arg>${expected_total}</arg>
+<doc>Verifies that the element identified by ``locator`` contains the exact text ``expected``.</doc>
+<status status="PASS" start="2026-08-20T00:00:13.778016" elapsed="1.196331"/>
+</kw>
+<arg>$ 59.98</arg>
+<status status="PASS" start="2026-08-20T00:00:12.569940" elapsed="2.404604"/>
+</kw>
+<kw name="Fechar Aplicativo" owner="setup">
+<kw name="Close Application" owner="AppiumLibrary">
+<msg time="2026-08-20T00:00:17.984630" level="INFO">C:\Users\Pichau\AppData\Local\Programs\Python\Python314\Lib\site-packages\appium\webdriver\appium_connection.py:65: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  return {**super().get_remote_connection_headers(parsed_url, keep_alive=keep_alive), **cls.extra_headers}</msg>
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2026-08-20T00:00:14.975309" elapsed="3.009807"/>
+</kw>
+<status status="PASS" start="2026-08-20T00:00:14.974887" elapsed="3.010432"/>
+</kw>
+<status status="PASS" start="2026-08-19T23:58:15.165533" elapsed="122.820089"/>
+</test>
+<status status="PASS" start="2026-08-19T23:58:14.767720" elapsed="123.222721"/>
+</suite>
+<status status="PASS" start="2026-08-19T23:58:14.763062" elapsed="123.230649"/>
+</suite>
+<status status="PASS" start="2026-08-19T23:58:14.714515" elapsed="123.288705"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Mobile projeto final" id="s1" pass="1" fail="0" skip="0">Mobile projeto final</stat>
+<stat name="Po" id="s1-s1" pass="1" fail="0" skip="0">Mobile projeto final.Po</stat>
+<stat name="Test Produto Po" id="s1-s1-s1" pass="1" fail="0" skip="0">Mobile projeto final.Po.Test Produto Po</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
